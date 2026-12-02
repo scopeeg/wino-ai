@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <script src="/assets/js/prefs.js"></script>
+  <meta name="theme-color" content="#f7f6fb">
+  <title data-i18n="page.help.title">مركز المساعدة — Wimo</title>
+  <link rel="icon" href="/assets/brand-icon.svg">
+  <link rel="stylesheet" href="/assets/css/platform.css">
+  <link rel="stylesheet" href="/assets/css/support.css">
+  <script src="/assets/js/i18n.js" defer></script>
+  <script src="/assets/js/platform.js" defer></script>
+  <script src="/assets/js/help.js" defer></script>
+</head>
+<body class="support-page help-page">
+  <div id="loading" class="full-state" role="status"><span class="mark" data-icon="logo"></span><p id="loading-text">جارٍ تحميل مركز المساعدة…</p></div>
+  <div id="app" class="support-shell" hidden>
+    <header class="support-header">
+      <div class="support-brand"><span id="brand-avatar" class="workspace-avatar"></span><div><b id="brand-name"></b><small id="brand-sector"></small></div></div>
+      <div class="support-actions">
+        <a id="help-back" class="button ghost" href="#"><span data-icon="arrow"></span> <span data-i18n="help.back">صفحة الدعم</span></a>
+        <div class="prefs">
+          <button type="button" class="button icon-only" data-theme-toggle aria-label="الوضع الليلي"><span data-icon="moon"></span></button>
+          <button type="button" class="button icon-only lang-toggle" data-lang-toggle aria-label="Switch to English"><span>EN</span></button>
+        </div>
+      </div>
+    </header>
+    <main class="support-main">
+      <section class="support-hero card help-hero">
+        <span class="eyebrow"><span data-icon="book"></span> <span data-i18n="help.eyebrow">مركز المساعدة</span></span>
+        <h1 id="help-title" data-i18n="help.heading">كيف يمكننا مساعدتك؟</h1>
+        <p data-i18n="help.subtitle">تصفّح الأسئلة الشائعة للعثور على إجابة سريعة.</p>
+        <label class="help-search"><span class="sr-only" data-i18n="help.search">ابحث في الأسئلة</span><span class="search-glyph" data-icon="search"></span><input id="help-search" type="search" autocomplete="off" placeholder="ابحث في الأسئلة…" data-i18n-placeholder="help.searchPlaceholder"></label>
+      </section>
+      <section class="card help-list-card">
+        <div class="card-heading"><div><h2 data-i18n="help.faqTitle">الأسئلة الشائعة</h2><p id="help-count"></p></div><span class="tile violet" data-icon="help"></span></div>
+        <div id="help-faqs" class="faq-list"></div>
+        <p id="help-empty" class="empty-state" hidden><strong data-i18n="help.empty">لا توجد أسئلة مطابقة.</strong></p>
+      </section>
+      <section class="card help-contact">
+        <div><h2 data-i18n="help.contactTitle">لم تجد إجابتك؟</h2><p data-i18n="help.contactDesc">أرسل طلب دعم وسيتواصل معك الفريق في أقرب وقت.</p></div>
+        <a id="help-contact-link" class="button primary" href="#"><span data-icon="inbox"></span> <span data-i18n="help.contact">تواصل مع الدعم</span></a>
+      </section>
+    </main>
+    <footer class="support-footer"><span id="footer-hours"></span><span><span data-i18n="support.powered">مدعوم بواسطة</span> <a href="/" target="_blank" rel="noopener noreferrer">Wimo</a></span></footer>
+  </div>
+</body></html>

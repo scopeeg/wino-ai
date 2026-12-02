@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0e1116">
+  <title>طريقة العمل | wimo ai</title>
+  <link rel="icon" href="assets/brand-icon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <style>
+    .feature-card{padding:28px;display:flex;flex-direction:column;gap:14px;height:100%}
+    .feature-icon{width:50px;height:50px;border-radius:14px;display:grid;place-items:center;background:var(--primary-soft);color:var(--primary);border:1px solid rgba(76,201,230,.16)}
+    .feature-icon svg{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+    .feature-card h3{margin:0;font-size:22px}.feature-card p{margin:0;color:var(--muted);font-size:15px}
+    .steps-wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+    .step{padding:28px}
+    .step-num{width:36px;height:36px;border-radius:10px;display:grid;place-items:center;background:var(--primary-soft);color:var(--primary);font-weight:800;font-size:14px;margin-bottom:16px;border:1px solid rgba(76,201,230,.16)}
+    .step h3{margin:0 0 10px;font-size:20px}.step p{margin:0;color:var(--muted);font-size:15px}
+    .track-panel{max-width:760px;margin:0 auto;padding:28px}
+    .track-form{display:flex;gap:12px}.track-form .input{flex:1}
+    .track-result{margin-top:20px;min-height:28px}
+    .track-result .status{font-size:18px;font-weight:700}
+    .track-result .note{margin:8px 0 0;color:var(--muted)}
+    .track-result .err{color:var(--danger)}
+    .track-steps{display:flex;gap:8px;margin-top:16px}
+    .track-steps span{flex:1;height:8px;border-radius:999px;background:#2a303b}
+    .track-steps span.on{background:var(--accent)}
+    .track-details{margin-top:16px;display:grid;gap:10px}
+    .track-detail{display:flex;justify-content:space-between;gap:16px;padding:12px 14px;border-radius:12px;background:#171b22;border:1px solid var(--line-soft);font-size:14px}
+    .track-detail .k{color:var(--muted)}.track-detail .v{font-weight:600;text-align:end;direction:ltr;overflow-wrap:anywhere}
+    .contact-panel{max-width:620px;margin:0 auto;padding:28px}
+    .contact-list{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:12px}
+    .contact-list a{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 18px;border-radius:14px;background:#171b22;border:1px solid var(--line-soft);transition:border-color .2s,background .2s}
+    .contact-list a:hover{border-color:#3a4454;background:#1a1f27}
+    .contact-list small{color:var(--muted);font-size:13px}.contact-list b{font-size:15px;direction:ltr}
+    @media (max-width:760px){.steps-wrap{grid-template-columns:1fr}.track-form{flex-direction:column}.track-panel,.contact-panel,.feature-card,.step{padding:22px}}
+  </style>
+</head>
+<body data-title-en="How it works | wimo ai" data-title-ar="طريقة العمل | wimo ai">
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html" aria-label="wimo ai"><img class="brand-mark" src="assets/brand-icon.svg" alt="" aria-hidden="true"><span>wimo ai</span></a>
+      <nav class="nav-links" id="nav-links">
+        <a href="index.html" data-en="Home" data-ar="الرئيسية">الرئيسية</a>
+        <a href="features.html" data-en="Features" data-ar="المميزات">المميزات</a>
+        <a href="how-it-works.html" data-en="How it works" data-ar="طريقة العمل">طريقة العمل</a>
+        <a href="track.html" data-en="Track order" data-ar="تتبع طلب">تتبع طلب</a>
+        <a href="contact.html" data-en="Contact us" data-ar="تواصل معنا">تواصل معنا</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="lang-btn" id="lang-btn" type="button">English</button>
+        <button class="icon-btn mobile-toggle" id="menu-toggle" type="button" aria-label="Menu" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="page-hero"><div class="container">
+      <a class="back-link" href="index.html"><span data-en="← Back to home" data-ar="العودة للرئيسية ←">العودة للرئيسية ←</span></a>
+      <div class="eyebrow" data-en="How it works" data-ar="طريقة العمل">طريقة العمل</div>
+      <h1 data-en="Up and running in 3 simple steps" data-ar="يشتغل في 3 خطوات بسيطة">يشتغل في 3 خطوات بسيطة</h1>
+      <p data-en="No complicated setup. Add it to your site and start serving customers." data-ar="بدون إعدادات معقدة. ضيفه لموقعك وابدأ خدمة عملائك.">بدون إعدادات معقدة. ضيفه لموقعك وابدأ خدمة عملائك.</p>
+    </div></section>
+    <section class="page-body"><div class="container">
+      <div class="steps-wrap"><div class="card step"><div class="step-num">1</div><h3 data-en="Add the script" data-ar="أضف السكربت">أضف السكربت</h3><p data-en="Copy one line of code and paste it before the closing body tag on your website." data-ar="انسخ سطر كود واحد وضعه قبل نهاية وسم body في موقعك.">انسخ سطر كود واحد وضعه قبل نهاية وسم body في موقعك.</p></div><div class="card step"><div class="step-num">2</div><h3 data-en="Customize instructions" data-ar="خصص التعليمات">خصص التعليمات</h3><p data-en="Add your products, prices, and policies so the assistant answers accurately." data-ar="أضف منتجاتك وأسعارك وسياساتك عشان المساعد يرد بدقة.">أضف منتجاتك وأسعارك وسياساتك عشان المساعد يرد بدقة.</p></div><div class="card step"><div class="step-num">3</div><h3 data-en="Receive orders" data-ar="استقبل الطلبات">استقبل الطلبات</h3><p data-en="Orders arrive in Google Sheets and your inbox, and customers can track them instantly." data-ar="الطلبات توصلك في Google Sheets والإيميل، والعميل يقدر يتابعها فورًا.">الطلبات توصلك في Google Sheets والإيميل، والعميل يقدر يتابعها فورًا.</p></div></div>
+    </div></section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html"><img class="brand-mark" src="assets/brand-icon.svg" alt="" aria-hidden="true"><span>wimo ai</span></a>
+          <p data-en="An AI assistant that answers customers, takes orders and tracks them on your website." data-ar="مساعد ذكي يرد على العملاء، يستلم الطلبات، ويتابعها على موقعك.">مساعد ذكي يرد على العملاء، يستلم الطلبات، ويتابعها على موقعك.</p>
+        </div>
+        <nav class="footer-col" aria-label="Pages"><h4 data-en="Pages" data-ar="الصفحات">الصفحات</h4><ul>
+          <li><a href="features.html" data-en="Features" data-ar="المميزات">المميزات</a></li>
+          <li><a href="how-it-works.html" data-en="How it works" data-ar="طريقة العمل">طريقة العمل</a></li>
+          <li><a href="track.html" data-en="Track order" data-ar="تتبع طلب">تتبع طلب</a></li>
+          <li><a href="contact.html" data-en="Contact us" data-ar="تواصل معنا">تواصل معنا</a></li>
+        </ul></nav>
+        <div class="footer-col"><h4 data-en="Contact" data-ar="تواصل">تواصل</h4><ul id="footer-contacts"></ul></div>
+      </div>
+      <div class="footer-bottom">
+        <div>© <span id="year"></span> wimo ai · Waled Elassy</div>
+        <div data-en="All rights reserved" data-ar="جميع الحقوق محفوظة">جميع الحقوق محفوظة</div>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/wai-config.js"></script>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>

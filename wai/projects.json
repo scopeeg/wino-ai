@@ -1,0 +1,5 @@
+[
+  {"id":"wimo-chat","title":"wimo ai: customer service chat","description":"A polite assistant that answers customers 24/7 in their own language, using your products, prices and policies. Opens full screen on phones.","url":"https://waledelassy58-lab.github.io/waled-elassy-ai/#features","tags":["chat","customer service"]},
+  {"id":"wimo-orders","title":"wimo ai: order taking","description":"Collects the customer's details step by step, confirms them and issues a unique order number. Orders arrive in your Google Sheet and Gmail, with optional WhatsApp and Messenger alerts.","url":"https://waledelassy58-lab.github.io/waled-elassy-ai/#features","tags":["orders","sheets","whatsapp"]},
+  {"id":"wimo-tracking","title":"wimo ai: order tracking","description":"Customers find their order by number or phone and see its status and a note on exactly where it has reached.","url":"https://waledelassy58-lab.github.io/waled-elassy-ai/#track","tags":["tracking","status"]}
+]

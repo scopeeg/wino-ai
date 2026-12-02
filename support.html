@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <script src="/assets/js/prefs.js"></script>
+  <meta name="theme-color" content="#f7f6fb">
+  <title data-i18n="page.support.title">الدعم — Wimo</title>
+  <link rel="icon" href="/assets/brand-icon.svg">
+  <link rel="stylesheet" href="/assets/css/platform.css">
+  <link rel="stylesheet" href="/assets/css/support.css">
+  <script src="/assets/js/i18n.js" defer></script>
+  <script src="/assets/js/platform.js" defer></script>
+  <script src="/assets/js/support.js" defer></script>
+</head>
+<body class="support-page">
+  <div id="loading" class="full-state" role="status"><span class="mark" data-icon="logo"></span><p id="loading-text">جارٍ تحميل صفحة الدعم…</p></div>
+  <div id="app" class="support-shell" hidden>
+    <header class="support-header">
+      <div class="support-brand"><span id="brand-avatar" class="workspace-avatar"></span><div><b id="brand-name"></b><small id="brand-sector"></small></div></div>
+      <div class="support-actions">
+        <a id="help-link" class="button ghost" hidden><span data-icon="help"></span> <span data-i18n="support.helpCenter">مركز المساعدة</span></a>
+        <div class="prefs">
+          <button type="button" class="button icon-only" data-theme-toggle aria-label="الوضع الليلي"><span data-icon="moon"></span></button>
+          <button type="button" class="button icon-only lang-toggle" data-lang-toggle aria-label="Switch to English"><span>EN</span></button>
+        </div>
+        <a id="brand-site" class="button ghost" target="_blank" rel="noopener noreferrer" hidden><span data-icon="external"></span> <span data-i18n="support.visit">زيارة الموقع</span></a>
+      </div>
+    </header>
+    <main class="support-main">
+      <section class="support-hero card"><span class="eyebrow"><span data-icon="sparkles"></span> <span data-i18n="support.eyebrow">مركز الدعم</span></span><h1 id="hero-title"></h1><p id="hero-greeting"></p><div id="contact-channels" class="channel-grid"></div></section>
+      <section class="support-grid">
+        <article class="card chat-card">
+          <div class="card-heading"><div><h2 data-i18n="support.askTitle">اسأل المساعد</h2><p data-i18n="support.askDesc">إجابات سريعة بناءً على معلومات النشاط.</p></div><span class="tile violet" data-icon="sparkles"></span></div>
+          <div id="suggestions" class="suggestions"></div>
+          <div id="chat-log" class="chat-log" aria-live="polite"></div>
+          <form id="chat-form" class="chat-form"><label class="sr-only" for="chat-input" data-i18n="support.inputSr">سؤالك</label><input id="chat-input" name="question" maxlength="1200" autocomplete="off" required placeholder="اكتب سؤالك هنا…" data-i18n-placeholder="support.inputPlaceholder"><button class="button primary" type="submit" data-i18n="support.send">إرسال</button></form>
+        </article>
+        <article class="card">
+          <div class="card-heading"><div><h2 data-i18n="support.ticketTitle">أرسل طلب دعم</h2><p data-i18n="support.ticketDesc">سيصل طلبك مباشرة إلى فريق النشاط.</p></div><span class="tile mint" data-icon="inbox"></span></div>
+          <form id="ticket-form" class="form-stack">
+            <label><span data-i18n="support.name">الاسم</span> <input name="name" required maxlength="100" autocomplete="name"></label>
+            <label><span data-i18n="support.email">البريد الإلكتروني</span> <input name="email" type="email" required maxlength="254" dir="ltr" autocomplete="email"></label>
+            <label><span data-i18n="support.subject">الموضوع</span> <input name="subject" required maxlength="180"></label>
+            <label><span data-i18n="support.message">الرسالة</span> <textarea name="message" required maxlength="4000" rows="5"></textarea></label>
+            <div id="ticket-feedback" class="feedback" role="status" hidden></div>
+            <button class="button primary" type="submit"><span data-icon="check"></span> <span data-i18n="support.submit">إرسال الطلب</span></button>
+          </form>
+        </article>
+      </section>
+
+      <section class="card follow-card">
+        <div class="card-heading"><div><h2 data-i18n="support.followTitle">تابع طلبك</h2><p data-i18n="support.followDesc">أدخل رقم الطلب والبريد نفسه الذي استخدمته لعرض المحادثة والرد.</p></div><span class="tile blue" data-icon="inbox"></span></div>
+        <form id="follow-form" class="follow-form">
+          <label><span data-i18n="support.ticketNumber">رقم الطلب</span> <input name="id" required maxlength="24" dir="ltr" autocomplete="off" placeholder="ABC123"></label>
+          <label><span data-i18n="support.email">البريد الإلكتروني</span> <input name="email" type="email" required maxlength="254" dir="ltr" autocomplete="email"></label>
+          <button class="button" type="submit"><span data-icon="inbox"></span> <span data-i18n="support.followAction">عرض الطلب</span></button>
+        </form>
+        <p id="follow-error" class="feedback" role="alert" hidden></p>
+        <div id="follow-result" hidden>
+          <div class="follow-head"><div><b id="follow-subject"></b><small id="follow-meta"></small></div><span id="follow-status" class="badge"></span></div>
+          <div id="follow-thread" class="thread" aria-live="polite"></div>
+          <form id="follow-reply" class="follow-reply">
+            <label><span data-i18n="support.reply">أضف ردًا</span> <textarea name="message" rows="3" required maxlength="4000" placeholder="اكتب ردك هنا…" data-i18n-placeholder="support.replyPlaceholder"></textarea></label>
+            <div class="actions"><button class="button primary" type="submit"><span data-icon="send"></span> <span data-i18n="support.sendReply">إرسال الرد</span></button></div>
+            <p id="follow-reply-feedback" class="feedback success" role="status" hidden></p>
+          </form>
+          <div class="rate-box"><b data-i18n="support.rateTitle">ما تقييمك للدعم؟</b><div id="follow-rate" class="rating" role="group" aria-label="تقييم الدعم" data-i18n-aria="support.rateAria"></div><p id="follow-rate-feedback" class="feedback success" role="status" hidden></p></div>
+        </div>
+      </section>
+    </main>
+    <footer class="support-footer"><span id="footer-hours"></span><span><span data-i18n="support.powered">مدعوم بواسطة</span> <a href="/" target="_blank" rel="noopener noreferrer">Wimo</a></span></footer>
+  </div>
+</body></html>

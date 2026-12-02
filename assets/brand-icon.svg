@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Wimo">
+  <defs>
+    <linearGradient id="bg" x1="16" y1="6" x2="112" y2="122" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8f80f8"/>
+      <stop offset=".52" stop-color="#6a58ea"/>
+      <stop offset="1" stop-color="#4638b8"/>
+    </linearGradient>
+    <linearGradient id="gloss" x1="64" y1="4" x2="64" y2="76" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".32"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="drop" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#241a6e" flood-opacity=".26"/>
+    </filter>
+  </defs>
+  <rect x="6" y="6" width="116" height="116" rx="34" fill="url(#bg)" filter="url(#drop)"/>
+  <rect x="6" y="6" width="116" height="116" rx="34" fill="url(#gloss)"/>
+  <rect x="6.75" y="6.75" width="114.5" height="114.5" rx="33.25" fill="none" stroke="#ffffff" stroke-opacity=".18" stroke-width="1.5"/>
+  <path d="M33 47.5 47.5 84 64 58 80.5 84 95 47.5" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

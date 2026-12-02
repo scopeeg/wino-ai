@@ -1,0 +1,18 @@
+# wimo ai - اعدادات التواصل (تتغير من هنا فقط، مرة واحدة لكل الموقع)
+# كل سطر بالشكل:  الاسم=القيمة   | السطر الفارغ او اللي يبدأ بـ # بيتجاهل
+# اي تعديل هنا بيظهر تلقائيا في الودجت والشات وصفحات الموقع وفي تعليمات البوت.
+
+# رقم واتساب بصيغة دولية بدون + (للروابط والطلبات)
+whatsapp=201274672579
+
+# رقم الهاتف كما يظهر للعميل
+phone=01274672579
+
+# صفحة فيسبوك / ماسنجر (اسم الصفحة فقط) - اتركه فارغا لإخفائه
+facebook=waled.mahran.2025
+
+# الايميل (Gmail)
+email=waledelassy58@gmail.com
+
+# رابط Google Apps Script (حفظ الطلبات وتتبعها)
+orders_url=https://script.google.com/macros/s/AKfycbwerqqWA4EJlZ85NurM-npXaOq7jBqFef-aZu6OJ3a0zhqDeiD4e4PTFarPZ7k3y-K8/exec

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <script src="/assets/js/prefs.js"></script>
+  <meta name="theme-color" content="#f7f6fb">
+  <meta name="description" content="أنشئ حساب Wimo أو سجّل الدخول إلى مساحة عملك." data-i18n-content="meta.account">
+  <title data-i18n="page.account.title">الحساب — Wimo</title>
+  <link rel="icon" href="/assets/brand-icon.svg">
+  <link rel="stylesheet" href="/assets/css/platform.css">
+  <script src="/assets/js/i18n.js" defer></script>
+  <script src="/assets/js/platform.js" defer></script>
+  <script src="/assets/js/account.js" defer></script>
+</head>
+<body class="auth-page">
+  <main class="auth-layout">
+    <aside class="auth-aside">
+      <a class="wordmark" href="/" aria-label="Wimo، الرئيسية" data-i18n-aria="home.wordmarkAria"><span class="mark" data-icon="logo"></span><strong>Wimo<span>.</span></strong></a>
+      <div>
+        <span class="eyebrow"><span data-icon="sparkles"></span> <span data-i18n="auth.asideEyebrow">مساحة دعم باسم نشاطك</span></span>
+        <h1><span data-i18n="auth.asideT1">أقرب إلى عملائك.</span><br><span data-i18n="auth.asideT2">أكثر تنظيمًا.</span></h1>
+        <p data-i18n="auth.asideDesc">أنشئ مكتب دعم يستقبل استفسارات عملائك ويعرض طرق التواصل المناسبة لنشاطك.</p>
+      </div>
+      <div class="auth-aside-foot">
+        <small data-i18n="auth.asideFoot">Wimo · منصة خدمة العملاء</small>
+        <div class="prefs">
+          <button type="button" class="button icon-only" data-theme-toggle aria-label="الوضع الليلي"><span data-icon="moon"></span></button>
+          <button type="button" class="button icon-only lang-toggle" data-lang-toggle aria-label="Switch to English"><span>EN</span></button>
+        </div>
+      </div>
+    </aside>
+    <section class="auth-main" aria-labelledby="auth-title">
+      <div class="auth-toolbar">
+        <a class="back-link" href="/"><span data-icon="chevron-right"></span> <span data-i18n="auth.back">العودة للرئيسية</span></a>
+        <div class="prefs">
+          <button type="button" class="button icon-only" data-theme-toggle aria-label="الوضع الليلي"><span data-icon="moon"></span></button>
+          <button type="button" class="button icon-only lang-toggle" data-lang-toggle aria-label="Switch to English"><span>EN</span></button>
+        </div>
+      </div>
+      <div class="auth-box">
+        <span class="tile violet" data-icon="user"></span>
+        <h2 id="auth-title">أنشئ حسابك</h2>
+        <p id="auth-description">ابدأ بإنشاء مساحة عمل مستقلة لنشاطك.</p>
+        <form id="auth-form">
+          <div id="registration-fields" class="form-group">
+            <label><span data-i18n="auth.businessName">اسم النشاط</span> <input name="name" autocomplete="organization" placeholder="مثال: استوديو لِين" data-i18n-placeholder="auth.businessPlaceholder" maxlength="100" required></label>
+            <label><span data-i18n="auth.sector">مجال العمل</span> <select name="sector" required data-sectors></select></label>
+          </div>
+          <label><span data-i18n="auth.email">البريد الإلكتروني</span> <input type="email" name="email" placeholder="you@example.com" data-i18n-placeholder="auth.emailPlaceholder" dir="ltr" autocomplete="username" maxlength="254" required></label>
+          <label><span data-i18n="auth.password">كلمة المرور</span> <input type="password" name="password" dir="ltr" autocomplete="new-password" minlength="10" maxlength="128" required aria-describedby="password-hint"><small id="password-hint" data-i18n="auth.passwordHint">استخدم ١٠ أحرف على الأقل.</small></label>
+          <p id="auth-error" class="feedback" role="alert" hidden></p>
+          <button class="button primary large" type="submit"><span id="auth-submit">إنشاء مساحة عمل</span><span data-icon="arrow"></span></button>
+        </form>
+        <p class="auth-switch"><span id="auth-switch-text">لديك حساب بالفعل؟</span> <a id="auth-switch" href="#login">تسجيل الدخول</a></p>
+      </div>
+    </section>
+  </main>
+</body></html>

@@ -1,0 +1,9 @@
+[
+  {
+    "id": "shop-demo",
+    "title": "اسم المشروع",
+    "description": "وصف قصير للمشروع وما يقدّمه للعميل.",
+    "url": "https://example.com/my-project",
+    "tags": ["متجر", "ووردبريس"]
+  }
+]

@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <script src="/assets/js/prefs.js"></script>
+  <title data-i18n="admin.title">إدارة المنصة — Wimo</title>
+  <link rel="icon" href="/assets/brand-icon.svg">
+  <link rel="stylesheet" href="/assets/css/platform.css">
+  <script src="/assets/js/i18n.js" defer></script>
+  <script src="/assets/js/platform.js" defer></script>
+  <script src="/assets/js/admin.js" defer></script>
+</head>
+<body class="dashboard-page">
+  <header class="site-header"><div class="wrap site-nav">
+    <a class="wordmark" href="/dashboard"><span class="mark" data-icon="logo"></span><strong>Wimo<span>.</span></strong></a>
+    <div class="actions"><a class="button" href="/dashboard" data-i18n="admin.back">لوحة مساحتي</a><div class="prefs"><button type="button" class="button icon-only" data-theme-toggle></button><button type="button" class="button icon-only lang-toggle" data-lang-toggle></button></div></div>
+  </div></header>
+  <main class="wrap admin-main">
+    <div class="page-intro"><div><div class="overline" data-i18n="admin.nav">إدارة المنصة</div><h1 data-i18n="admin.manage">الحسابات والاشتراكات</h1><p data-i18n="admin.manageDesc">أدر خطط العملاء ومواعيد الانتهاء وصلاحيات كل مساحة عمل من مكان واحد.</p></div></div>
+    <div id="admin-metrics" class="metrics admin-metrics" aria-live="polite"></div>
+    <div class="team-grid">
+      <section class="card form-stack">
+        <form id="search-form" class="form-stack">
+          <label><span data-i18n="admin.search">ابحث بالاسم أو البريد أو رمز المساحة</span><input name="query" type="search" maxlength="254"></label>
+          <label><span data-i18n="dash.statusLabel">الحالة</span><select name="status"><option value="all" data-i18n="status.all">كل الحالات</option><option value="active" data-i18n="admin.state.active">نشط</option><option value="suspended" data-i18n="admin.state.suspended">معلّق</option><option value="expired" data-i18n="admin.state.expired">منتهي</option><option value="soon" data-i18n="admin.state.soon">ينتهي خلال ٧ أيام</option></select></label>
+          <button type="submit" class="button" data-i18n="dash.search">البحث</button>
+        </form>
+        <p id="list-status" class="muted" role="status"></p>
+        <div id="workspace-list" class="team-list"></div>
+      </section>
+      <section class="card form-stack">
+        <p id="choose-workspace" data-i18n="admin.choose">اختر مساحة عمل لإدارة اشتراكها وصلاحياتها.</p>
+        <p id="feedback" class="feedback" role="status" hidden></p>
+        <div id="workspace-detail" class="form-stack" hidden>
+          <div><h2 id="workspace-name"></h2><p id="workspace-info" class="muted" dir="auto"></p></div>
+          <form id="settings-form" class="form-stack">
+            <div class="form-grid">
+              <label><span data-i18n="admin.plan">الخطة</span><select name="plan"><option value="free" data-i18n="admin.plan.free">مجانية</option><option value="trial" data-i18n="admin.plan.trial">تجريبية</option><option value="basic" data-i18n="admin.plan.basic">أساسية</option><option value="pro" data-i18n="admin.plan.pro">احترافية</option><option value="enterprise" data-i18n="admin.plan.enterprise">مؤسسات</option></select></label>
+              <label><span data-i18n="admin.expiry">آخر يوم للاشتراك</span><input name="expires_on" type="date" min="1970-01-01" max="9999-12-30" dir="ltr"><small data-i18n="admin.expiryHint">اتركه فارغًا لاشتراك بلا موعد انتهاء. الانتهاء عند نهاية اليوم بتوقيت UTC.</small></label>
+            </div>
+            <fieldset class="admin-permissions"><legend data-i18n="admin.permissions">صلاحيات المساحة</legend>
+              <label class="checkbox-row"><input name="allow_public" type="checkbox"><span data-i18n="admin.allowPublic">السماح بصفحة الدعم والتضمين</span></label>
+              <label class="checkbox-row"><input name="published" type="checkbox"><span data-i18n="admin.published">نشر صفحة الدعم</span></label>
+              <label class="checkbox-row"><input name="allow_api" type="checkbox"><span data-i18n="admin.allowApi">السماح بربط API للتذاكر</span></label>
+              <label class="checkbox-row"><input name="allow_team" type="checkbox"><span data-i18n="admin.allowTeam">السماح بدخول الوكلاء وإضافتهم</span></label>
+              <label class="checkbox-row"><input name="allow_gemini" type="checkbox"><span data-i18n="admin.allowGemini">السماح لمساعد Gemini باستخدام المفتاح</span></label>
+            </fieldset>
+            <label class="checkbox-row" id="suspend-option"><input name="suspended" type="checkbox"><span data-i18n="admin.suspend">تعليق المساحة ومنع الدخول</span></label>
+            <button type="submit" class="button primary" data-i18n="admin.saveSettings">حفظ الاشتراك والصلاحيات</button>
+          </form>
+          <details id="key-section"><summary data-i18n="admin.heading">مفاتيح Google Gemini</summary>
+            <form id="key-form" class="form-stack">
+              <p id="key-status" class="badge" role="status"></p>
+              <p id="vault-warning" class="muted" data-i18n="admin.vaultMissing" hidden></p>
+              <label><span data-i18n="admin.key">مفتاح Google Gemini الجديد</span><input name="key" type="password" autocomplete="new-password" required minlength="20" maxlength="256" dir="ltr"><small data-i18n="admin.keyHint">لا يمكن قراءة المفتاح بعد حفظه. إدخال مفتاح جديد يستبدل الحالي.</small></label>
+              <div class="actions"><button type="submit" class="button primary" data-i18n="admin.save">حفظ المفتاح</button><button type="button" id="remove-key" class="button danger" hidden data-i18n="admin.remove">إزالة المفتاح</button></div>
+            </form>
+          </details>
+          <details><summary data-i18n="admin.security">الأمان والجلسات</summary>
+            <div class="actions admin-detail-content"><button id="end-sessions" class="button danger" type="button" data-i18n="admin.sessions">إنهاء جلسات الحساب</button><button id="revoke-api" class="button danger" type="button" data-i18n="admin.apiRevoke">إلغاء مفتاح API للتذاكر</button></div>
+          </details>
+          <details open><summary data-i18n="admin.history">آخر إجراءات المدير</summary><ul id="admin-history" class="admin-history"></ul></details>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
